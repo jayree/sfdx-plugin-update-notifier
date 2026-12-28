@@ -1,3 +1,11 @@
+## [1.2.193](https://github.com/jayree/sfdx-plugin-update-notifier/compare/v1.2.192...1.2.193) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/changelog from 1.2.44 to 1.2.48 ([#1345](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1345)) ([47388e5](https://github.com/jayree/sfdx-plugin-update-notifier/commit/47388e5642cb78bfa0f645c006f8607259bf8dc6))
+* **deps:** bump tslib from 2.8.1 to 2.9.1 ([#1329](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1329)) ([528721d](https://github.com/jayree/sfdx-plugin-update-notifier/commit/528721df439a0360613e9d39164782aa9e8922af))
+
 ## [1.2.192](https://github.com/jayree/sfdx-plugin-update-notifier/compare/v1.2.191...v1.2.192) (2026-10-30)
 
 
