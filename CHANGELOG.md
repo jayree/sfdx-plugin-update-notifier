@@ -1,3 +1,10 @@
+## [1.2.194](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.193...1.2.194) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.8 to 4.0.12 ([#1346](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1346)) ([87aea1b](https://github.com/jayree/sfdx-plugin-update-notifier/commit/87aea1bbaef06b2c26a78ea4774a60cd4467ee4c))
+
 ## [1.2.193](https://github.com/jayree/sfdx-plugin-update-notifier/compare/v1.2.192...1.2.193) (2026-12-28)
 
 
