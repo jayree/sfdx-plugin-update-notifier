@@ -6118,10 +6118,10 @@ object-keys@^1.1.1:
   resolved "https://registry.yarnpkg.com/object-keys/-/object-keys-1.1.1.tgz#1c47f272df277f3b1daf061677d9c82e2322c60e"
   integrity sha512-NuAESUOUMrlIXOfHKzD6bpPu3tYt3xvjNdRIQ+FeT0lNb4K8WR70CaDxhuNguS2XG+GjkyMwOzsN5ZktImfhLA==
 
-oclif-plugin-update-notifier@^1.5.185:
-  version "1.5.185"
-  resolved "https://registry.yarnpkg.com/oclif-plugin-update-notifier/-/oclif-plugin-update-notifier-1.5.185.tgz#41a126816ac6fb1db4f151004407dc585b291220"
-  integrity sha512-xlf9JmQErcvpPJ1SQO/NAZ59IkYbP6P4iKEb+zw2tBNjzLL5lS94hfJJPKkHniMTg6yoBWCgS6qchVx15mWj7Q==
+oclif-plugin-update-notifier@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/oclif-plugin-update-notifier/-/oclif-plugin-update-notifier-2.0.0.tgz#123e0af08d7dfbf1b12d149289362f21af9ec410"
+  integrity sha512-aab16AJMjqa7ZlI6IZNynBbnVaAnz2NNcWDJW6zpNKglus7jk/Fx3ZuQrqp16tBdHEQUeWLe6xBKQK/fv+T7dA==
   dependencies:
     "@jayree/changelog" "^1.2.53"
     "@oclif/core" "^5.1.7"
