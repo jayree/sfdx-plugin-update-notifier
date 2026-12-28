@@ -1,3 +1,16 @@
+## [2.0.0](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.196...2.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* raises minimum Node.js to >=22.0.0
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+
+### Features
+
+* require Node.js >=22.0.0 ([#1370](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1370)) ([f8c8094](https://github.com/jayree/sfdx-plugin-update-notifier/commit/f8c80948a6c75601775bfe4f906cd8b6be0488be))
+
 ## [1.2.196](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.195...1.2.196) (2026-12-28)
 
 
