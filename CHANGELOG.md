@@ -1,3 +1,10 @@
+## [1.2.196](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.195...1.2.196) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump oclif-plugin-update-notifier from 1.5.181 to 1.5.185 ([#1368](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1368)) ([0bdac46](https://github.com/jayree/sfdx-plugin-update-notifier/commit/0bdac4647806c9c556a887d005ce75093ffb3859))
+
 ## [1.2.195](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.194...1.2.195) (2026-12-28)
 
 
