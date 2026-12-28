@@ -1,3 +1,10 @@
+## [1.2.195](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.194...1.2.195) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/changelog from 1.2.48 to 1.2.54 ([#1367](https://github.com/jayree/sfdx-plugin-update-notifier/issues/1367)) ([109a3ff](https://github.com/jayree/sfdx-plugin-update-notifier/commit/109a3fff02b6a34537a78be75869c94c6ff62280))
+
 ## [1.2.194](https://github.com/jayree/sfdx-plugin-update-notifier/compare/1.2.193...1.2.194) (2026-12-28)
 
 
